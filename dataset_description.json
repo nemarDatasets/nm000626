@@ -1,0 +1,31 @@
+{
+  "Name": "Uninformed choices for BCI-assisted decision-making: brain-wide sEEG (Gimple et al. 2025, OSF pex8r)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "No licence stated by the source: private copy, not for redistribution (OSF pex8r lists no licence)",
+  "Authors": [
+    "Sophia Gimple",
+    "Christian Herff"
+  ],
+  "HowToAcknowledge": "Cite the paper and the OSF project listed in ReferencesAndLinks.",
+  "ReferencesAndLinks": [
+    "https://osf.io/pex8r/",
+    "https://doi.org/10.1101/2025.11.12.688013"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/pex8r/"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "convert_herff.py",
+      "Description": "find9 literature lane (uninformed): numpy arrays -> continuous BrainVision"
+    },
+    {
+      "Name": "dep1027lit_stage.py",
+      "Description": "Packaging of the find9 literature-lane BIDS conversion as a private NEMAR copy (README/licence text only; data files unchanged)."
+    }
+  ],
+  "Acknowledgements": "Private NEMAR copy of OSF project pex8r (https://osf.io/pex8r/), data of Gimple et al. (2025) 'Uninformed choices for BCI-assisted decision-making', bioRxiv doi:10.1101/2025.11.12.688013 (Maastricht UMC+ / Kempenhaeghe, Herff lab). Not to be published."
+}

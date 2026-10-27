@@ -1,0 +1,17 @@
+{
+  "rt_all": true,
+  "n_runs_report": 6,
+  "hours_report": 0.5964966765110487,
+  "union_hours": null,
+  "new_subjects": null,
+  "new_union_hours": null,
+  "new_file_hours": null,
+  "n_subjects": 6,
+  "n_recordings": 6,
+  "recording_types": [
+    "continuous"
+  ],
+  "dropped_work_files": [],
+  "source_draft": "work/find9/lit/herff-uninformedchoice/bids_draft",
+  "staged_by": "harness/dep1027lit_stage.py"
+}

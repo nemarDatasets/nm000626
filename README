@@ -1,0 +1,22 @@
+# Uninformed choices for BCI-assisted decision-making: brain-wide sEEG (Gimple et al. 2025, OSF pex8r)
+
+Source: https://osf.io/pex8r/ (licence: n/a (OSF project lists no licence; public)); paper: https://doi.org/10.1101/2025.11.12.688013. Maastricht UMC+ / Kempenhaeghe stereo-EEG (Herff lab).
+6 participants, 6 continuous runs, total 0.596 h. Arrays were written unchanged (float32
+BrainVision); units are not stated in the release (written as uV). Sampling rate 1024 Hz (Micromed), or derived from the
+released timestamps. Events are the release's per-sample label/marker arrays, run-length encoded (onset, duration, label).
+
+Participant codes (P##) are the release's; the same people may appear in other Maastricht releases (e.g. NEMAR nm000371,
+Verwoert 2022, and the Ottenhoff 2025 grasping release), see the hand-off notes.
+
+## Person overlap with other NEMAR datasets
+Contact-list comparison (Jaccard of channel names): P02 = nm000371 sub-10 (1.000), P04 = nm000516 sub-10 (0.977); P01, P03, P05, P06 best match <= 0.30. 4 participants are new. Do not pool subject counts without checking.
+
+## Private NEMAR copy
+Private NEMAR copy of OSF project pex8r (https://osf.io/pex8r/), data of Gimple et al. (2025) 'Uninformed choices for BCI-assisted decision-making', bioRxiv doi:10.1101/2025.11.12.688013 (Maastricht UMC+ / Kempenhaeghe, Herff lab): https://osf.io/pex8r/. Do not publish.
+Licence / terms: No licence stated by the source: private copy, not for redistribution. The OSF project pex8r lists no licence; the bioRxiv preprint licence does not cover the OSF data files.
+Bruno Aristimunha decided in October 2026 that a private copy needs no licence. This copy must not be published or redistributed unless the authors grant permission.
+Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording dates) have the day set to 01.
+
+## Who may use the data
+Access is limited to the depositor and this dataset's NEMAR collaborators. Everyone else should obtain the data from the source
+(https://osf.io/pex8r/).
