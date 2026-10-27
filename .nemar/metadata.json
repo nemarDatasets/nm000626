@@ -1,0 +1,74 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Sophia Gimple": {
+      "orcid": "0009-0003-0594-7893"
+    },
+    "Christian Herff": {
+      "orcid": "0000-0002-5610-2618"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1101/2025.11.12.688013",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000626",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000626",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Uninformed choices for BCI-assisted decision-making: brain-wide sEEG (Gimple et al. 2025, OSF pex8r)",
+  "license": "No licence stated by the source: private copy, not for redistribution (OSF pex8r lists no licence)",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "1001 MB (13 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Stereo-EEG (sEEG) recordings from six participants at Maastricht UMC+ / Kempenhaeghe, acquired during a task on uninformed choices relevant to brain-computer interface (BCI)-assisted decision-making. The data are continuous recordings sampled at 1024 Hz (Micromed), totalling about 0.6 hours, with events derived from the release's per-sample label and marker arrays. The dataset supports analysis of brain-wide neural signatures of uninformed choices.",
+  "methods_description": "Continuous sEEG recorded with a Micromed system at 1024 Hz. Released numpy arrays were written unchanged as float32 BrainVision files, and per-sample label/marker arrays were run-length encoded into events (onset, duration, label).",
+  "keywords": [
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "sEEG"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "Clinical Decision-Making",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000066491"
+    },
+    {
+      "term": "uninformed choices"
+    },
+    {
+      "term": "intracranial EEG"
+    }
+  ],
+  "source_hash": "c50cbf43e2680a88ccc33108c77922c04d5f8cf676df8c9e9faaf885a15dd179"
+}
