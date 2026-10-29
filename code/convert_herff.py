@@ -176,12 +176,12 @@ def main():
             if cc:
                 rr = list(csv.DictReader(open(f"{F}/{P}/{cc[0]}")))
                 keys = list(rr[0].keys()) if rr else []
-                nk = keys[0] if keys else None
+                nk = "contact_name" if "contact_name" in keys else (keys[0] if keys else None)  # keys[0]: unnamed row-index column; contact_name e.g. "['LA1']"
                 xk = [k for k in keys if re.search(r"native.*x|x.*native", k, re.I)] or [k for k in keys if k.lower() in ("x", "coord_x")]
                 yk = [k for k in keys if re.search(r"native.*y|y.*native", k, re.I)] or [k for k in keys if k.lower() in ("y", "coord_y")]
                 zk = [k for k in keys if re.search(r"native.*z|z.*native", k, re.I)] or [k for k in keys if k.lower() in ("z", "coord_z")]
                 for r in rr:
-                    rows.append([r[nk], r[xk[0]] if xk else "n/a", r[yk[0]] if yk else "n/a", r[zk[0]] if zk else "n/a", "n/a", "n/a"])
+                    rows.append([r[nk].strip("[]'"), r[xk[0]] if xk else "n/a", r[yk[0]] if yk else "n/a", r[zk[0]] if zk else "n/a", "n/a", "n/a"])
                 print("COORD_KEYS", P, keys, flush=True)
             electrodes(sub, rows or [[n, "n/a", "n/a", "n/a", "n/a", "n/a"] for n in names], "Coordinates from the release's contact_coordinates csv (native space columns when present).")
             parts.append([sub, "homo sapiens", P, len(names), round(x.shape[1] / fs, 2)])

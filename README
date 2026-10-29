@@ -4,6 +4,9 @@ Source: https://osf.io/pex8r/ (licence: n/a (OSF project lists no licence; publi
 6 participants, 6 continuous runs, total 0.596 h. Arrays were written unchanged (float32
 BrainVision); units are not stated in the release (written as uV). Sampling rate 1024 Hz (Micromed), or derived from the
 released timestamps. Events are the release's per-sample label/marker arrays, run-length encoded (onset, duration, label).
+electrodes.tsv has one row per row of the release's `P##contact_coordinates_MNI_and_native_space.csv` (native-space
+x/y/z, mm), named by its `contact_name` column, so every channel in channels.tsv has a row (717 of 717; 109 listed
+contacts have no channel).
 
 Participant codes (P##) are the release's; the same people may appear in other Maastricht releases (e.g. NEMAR nm000371,
 Verwoert 2022, and the Ottenhoff 2025 grasping release), see the hand-off notes.
