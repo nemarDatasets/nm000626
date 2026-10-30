@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Uninformed choices for BCI-assisted decision-making: brain-wide sEEG (Gimple et al. 2025, OSF pex8r)",
+  "description": "Stereo-EEG (sEEG) recordings from 6 participants at Maastricht UMC+ / Kempenhaeghe, collected to study brain-wide neural signatures of uninformed choices in the context of brain-computer interface (BCI)-assisted decision-making. The release contains 6 continuous runs (about 0.6 h in total) sampled at 1024 Hz, with per-sample label/marker events and electrode contact coordinates in native space.",
+  "methods_description": "Continuous sEEG was recorded with a Micromed system at 1024 Hz. Arrays were converted unchanged to float32 BrainVision format. Per-sample label/marker arrays were run-length encoded into events (onset, duration, label). Electrode coordinates are given in native space in mm.",
+  "license": "No licence stated by the source: private copy, not for redistribution (OSF pex8r lists no licence)",
+  "dataset_type": "raw",
   "authors": {
     "Sophia Gimple": {
       "orcid": "0009-0003-0594-7893"
@@ -9,44 +14,6 @@
       "orcid": "0000-0002-5610-2618"
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.1101/2025.11.12.688013",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000626",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000626",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Uninformed choices for BCI-assisted decision-making: brain-wide sEEG (Gimple et al. 2025, OSF pex8r)",
-  "license": "No licence stated by the source: private copy, not for redistribution (OSF pex8r lists no licence)",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "resource_type_specific": "iEEG Dataset",
-  "sizes": [
-    "1001 MB (13 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".py",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "description": "Stereo-EEG (sEEG) recordings from six participants at Maastricht UMC+ / Kempenhaeghe, acquired during a task on uninformed choices relevant to brain-computer interface (BCI)-assisted decision-making. The data are continuous recordings sampled at 1024 Hz (Micromed), totalling about 0.6 hours, with events derived from the release's per-sample label and marker arrays. The dataset supports analysis of brain-wide neural signatures of uninformed choices.",
-  "methods_description": "Continuous sEEG recorded with a Micromed system at 1024 Hz. Released numpy arrays were written unchanged as float32 BrainVision files, and per-sample label/marker arrays were run-length encoded into events (onset, duration, label).",
   "keywords": [
     {
       "term": "stereo-EEG"
@@ -70,5 +37,39 @@
       "term": "intracranial EEG"
     }
   ],
-  "source_hash": "c50cbf43e2680a88ccc33108c77922c04d5f8cf676df8c9e9faaf885a15dd179"
+  "related_identifiers": [
+    {
+      "identifier": "10.1101/2025.11.12.688013",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000626",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000626",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "1001 MB (13 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "source_hash": "4c8f28e4e7350b135fabca44fdeb1cc98c5997a8637507c0895aaa70fcc6f77c"
 }
