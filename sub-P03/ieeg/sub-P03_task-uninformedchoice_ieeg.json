@@ -1,10 +1,10 @@
 {
   "TaskName": "uninformedchoice",
-  "SamplingFrequency": 1023.998,
+  "SamplingFrequency": 1024.0,
   "PowerLineFrequency": 50,
   "SoftwareFilters": "n/a",
   "RecordingType": "continuous",
-  "RecordingDuration": 342.5319190076543,
+  "RecordingDuration": 342.53125,
   "SEEGChannelCount": 157,
   "ECOGChannelCount": 0,
   "EEGChannelCount": 0,
@@ -18,5 +18,5 @@
   "ElectricalStimulation": false,
   "TaskDescription": "Choices between options without informative cues, for BCI-assisted decision-making (Gimple et al. 2025); events = per-sample marker strings of the release, run-length encoded.",
   "Instructions": "n/a",
-  "SubjectArtefactDescription": "2 timestamp gaps > 1.5 samples in the release (samples written contiguously)."
+  "SubjectArtefactDescription": "2 timestamp gaps > 1.5 samples in the release (samples written contiguously). Rate derived from the release's LSL timestamps: 1023.998 Hz (computer receive times, jittered); SamplingFrequency is the nominal amplifier rate 1024 Hz (Micromed, as in the paper), Oct 2026."
 }

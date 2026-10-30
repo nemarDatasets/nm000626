@@ -1,9 +1,9 @@
 # Uninformed choices for BCI-assisted decision-making: brain-wide sEEG (Gimple et al. 2025, OSF pex8r)
 
 Source: https://osf.io/pex8r/ (licence: n/a (OSF project lists no licence; public)); paper: https://doi.org/10.1101/2025.11.12.688013. Maastricht UMC+ / Kempenhaeghe stereo-EEG (Herff lab).
-6 participants, 6 continuous runs, total 0.596 h. Arrays were written unchanged (float32
-BrainVision); units are not stated in the release (written as uV). Sampling rate 1024 Hz (Micromed), or derived from the
-released timestamps. Events are the release's per-sample label/marker arrays, run-length encoded (onset, duration, label).
+6 participants, 6 continuous runs, total 0.597 h. Arrays were written unchanged (float32
+BrainVision); units are not stated in the release (written as uV). Sampling rate 1024 Hz (Micromed, nominal; see
+"Sampling rate" below). Events are the release's per-sample label/marker arrays, run-length encoded (onset, duration, label).
 electrodes.tsv has one row per row of the release's `P##contact_coordinates_MNI_and_native_space.csv` (native-space
 x/y/z, mm), named by its `contact_name` column, so every channel in channels.tsv has a row (717 of 717; 109 listed
 contacts have no channel).
@@ -23,3 +23,17 @@ Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording
 ## Who may use the data
 Access is limited to the depositor and this dataset's NEMAR collaborators. Everyone else should obtain the data from the source
 (https://osf.io/pex8r/).
+
+## Sampling rate (Oct 2026)
+
+SamplingFrequency is the nominal 1024 Hz of the Micromed amplifier, as stated in the paper. Up to Oct 2026 this copy gave a
+rate derived from the release's LSL timestamps (1023.998-1024.123 Hz; external review by J. Gadonneix, issue 2). Those
+timestamps are receive times of the recording computer: they are not monotonic (90-3,964 backward steps per run, down to
+-36 ms; 2-46 ms from a straight line), and the rates derived from them scatter around 1024 Hz (4 of 6 runs within 7 ppm, at
+most +120 ppm in sub-P01) without a common offset, so they measure the computer clock, not the amplifier. The samples are
+contiguous. Changed together: .vhdr SamplingInterval 976.5625 us (plain git files: the deposited headers, verified against their
+annex keys, with only this line changed), _ieeg.json SamplingFrequency and RecordingDuration (the timestamp rate is kept in
+SubjectArtefactDescription), channels.tsv sampling_frequency, events.tsv onset = sample / 1024 and duration (the `sample`
+column is unchanged; onsets move by at most 45 ms, at the end of sub-P01), participants.tsv duration_s. Data unchanged.
+Evidence: code/jfb1030_626_lsl_timestamps.json (fc_lsl626.py); script code/jfb1030_626_nominal_fs.py; per-run report
+code/jfb1030_626_nominal_fs_report.json.

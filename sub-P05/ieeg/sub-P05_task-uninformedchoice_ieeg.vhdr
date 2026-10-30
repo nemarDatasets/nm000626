@@ -1,1 +1,77 @@
-/annex/objects/SHA256E-s1303--c3812b699d0474a46a2f158a365463505c347202c69bbb4d564deaff643e719e.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; written by find9-lit
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-P05_task-uninformedchoice_ieeg.eeg
+MarkerFile=sub-P05_task-uninformedchoice_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=57
+SamplingInterval=976.5625
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+; Ch<n>=<Name>,<Reference>,<Resolution>,<Unit>
+Ch1=LH1,,1,uV
+Ch2=LH2,,1,uV
+Ch3=LH3,,1,uV
+Ch4=LH4,,1,uV
+Ch5=LH5,,1,uV
+Ch6=LH6,,1,uV
+Ch7=LH7,,1,uV
+Ch8=LH8,,1,uV
+Ch9=LH9,,1,uV
+Ch10=LH10,,1,uV
+Ch11=LI1,,1,uV
+Ch12=LI2,,1,uV
+Ch13=LI3,,1,uV
+Ch14=LI4,,1,uV
+Ch15=LI5,,1,uV
+Ch16=LI6,,1,uV
+Ch17=LI7,,1,uV
+Ch18=LI8,,1,uV
+Ch19=LK1,,1,uV
+Ch20=LK2,,1,uV
+Ch21=LK3,,1,uV
+Ch22=LK4,,1,uV
+Ch23=LK5,,1,uV
+Ch24=LK6,,1,uV
+Ch25=LK7,,1,uV
+Ch26=LN1,,1,uV
+Ch27=LN2,,1,uV
+Ch28=LN3,,1,uV
+Ch29=LN4,,1,uV
+Ch30=LN5,,1,uV
+Ch31=LN6,,1,uV
+Ch32=LN8,,1,uV
+Ch33=LN9,,1,uV
+Ch34=LN10,,1,uV
+Ch35=LN11,,1,uV
+Ch36=LN12,,1,uV
+Ch37=LN13,,1,uV
+Ch38=LN14,,1,uV
+Ch39=LN15,,1,uV
+Ch40=LT1,,1,uV
+Ch41=LT2,,1,uV
+Ch42=LT3,,1,uV
+Ch43=LT4,,1,uV
+Ch44=LT5,,1,uV
+Ch45=LT6,,1,uV
+Ch46=LT7,,1,uV
+Ch47=LT8,,1,uV
+Ch48=LU1,,1,uV
+Ch49=LU2,,1,uV
+Ch50=LU3,,1,uV
+Ch51=LU4,,1,uV
+Ch52=LU5,,1,uV
+Ch53=LU6,,1,uV
+Ch54=LU7,,1,uV
+Ch55=LU8,,1,uV
+Ch56=LU9,,1,uV
+Ch57=LU10,,1,uV
+
+[Comment]
+pex8r sub-P05_task-uninformedchoice

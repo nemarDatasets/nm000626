@@ -1,0 +1,62 @@
+[
+ {
+  "run": "sub-P01/ieeg/sub-P01_task-uninformedchoice",
+  "fs_old": 1024.123,
+  "n_samples": 396480,
+  "n_channels": 127,
+  "duration_old": 387.141,
+  "duration_new": 387.188,
+  "n_events": 548,
+  "max_onset_shift_ms": -44.618
+ },
+ {
+  "run": "sub-P02/ieeg/sub-P02_task-uninformedchoice",
+  "fs_old": 1024.083,
+  "n_samples": 376480,
+  "n_channels": 122,
+  "duration_old": 367.626,
+  "duration_new": 367.656,
+  "n_events": 606,
+  "max_onset_shift_ms": -28.704
+ },
+ {
+  "run": "sub-P03/ieeg/sub-P03_task-uninformedchoice",
+  "fs_old": 1023.998,
+  "n_samples": 350752,
+  "n_channels": 157,
+  "duration_old": 342.532,
+  "duration_new": 342.531,
+  "n_events": 550,
+  "max_onset_shift_ms": 0.646
+ },
+ {
+  "run": "sub-P04/ieeg/sub-P04_task-uninformedchoice",
+  "fs_old": 1024.007,
+  "n_samples": 351776,
+  "n_channels": 127,
+  "duration_old": 343.529,
+  "duration_new": 343.531,
+  "n_events": 546,
+  "max_onset_shift_ms": -2.282
+ },
+ {
+  "run": "sub-P05/ieeg/sub-P05_task-uninformedchoice",
+  "fs_old": 1024.001,
+  "n_samples": 366112,
+  "n_channels": 57,
+  "duration_old": 357.531,
+  "duration_new": 357.531,
+  "n_events": 568,
+  "max_onset_shift_ms": -0.333
+ },
+ {
+  "run": "sub-P06/ieeg/sub-P06_task-uninformedchoice",
+  "fs_old": 1024.007,
+  "n_samples": 357408,
+  "n_channels": 127,
+  "duration_old": 349.029,
+  "duration_new": 349.031,
+  "n_events": 542,
+  "max_onset_shift_ms": -2.308
+ }
+]
