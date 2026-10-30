@@ -1,0 +1,2 @@
+1.0.0 2026-10-29
+  - electrodes.tsv (6 files, 826 rows): `name` is the release CSV's `contact_name` instead of its row index, so all 717 channels match a row; coordinates unchanged. README note; code/convert_herff.py reads `contact_name`.
