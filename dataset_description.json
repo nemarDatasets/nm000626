@@ -2,7 +2,7 @@
   "Name": "Uninformed choices for BCI-assisted decision-making: brain-wide sEEG (Gimple et al. 2025, OSF pex8r)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "License": "No licence stated by the source: private copy, not for redistribution (OSF pex8r lists no licence)",
   "Authors": [
     "Sophia Gimple",

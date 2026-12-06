@@ -1,3 +1,6 @@
+1.0.1 2026-12-06
+  - events.json: column descriptions added (enrich_events).
+
 1.0.0 2026-10-29
   - SamplingFrequency = nominal 1024 Hz (was the LSL-timestamp rate 1023.998-1024.123 Hz) in .vhdr (plain git), ieeg.json, channels.tsv; events.tsv onsets/durations from the unchanged sample column; participants.tsv duration_s; README 'Sampling rate'.
   - electrodes.tsv (6 files, 826 rows): `name` is the release CSV's `contact_name` instead of its row index, so all 717 channels match a row; coordinates unchanged. README note; code/convert_herff.py reads `contact_name`.
