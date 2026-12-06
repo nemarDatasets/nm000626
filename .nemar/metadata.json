@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Uninformed choices for BCI-assisted decision-making: brain-wide sEEG (Gimple et al. 2025, OSF pex8r)",
-  "description": "Stereo-EEG (sEEG) recordings from 6 participants at Maastricht UMC+ / Kempenhaeghe, collected for a study of brain-wide neural signatures of uninformed choices in the context of brain-computer interface (BCI) assisted decision-making. The release contains 6 continuous runs (about 0.6 hours in total) sampled at a nominal 1024 Hz, with run-length encoded event markers and electrode contact coordinates in native space.",
-  "methods_description": "Stereo-EEG was recorded with a Micromed amplifier at a nominal sampling rate of 1024 Hz in patients at the Epilepsy Center Kempenhaeghe. Continuous data arrays were converted to float32 BrainVision format, and per-sample label/marker arrays were run-length encoded into events. Electrode contact coordinates are given in native space (mm).",
+  "description": "Stereo-EEG recordings from 6 participants undergoing clinical monitoring at Kempenhaeghe, collected at Maastricht UMC+ (Herff lab) to study brain-wide neural signatures of uninformed choices for brain-computer interface (BCI) assisted decision-making. The dataset comprises 6 continuous runs (about 0.6 h in total) sampled at a nominal 1024 Hz, with per-sample event markers run-length encoded into events, and electrode coordinates in native space.",
+  "methods_description": "Stereo-EEG was recorded with a Micromed amplifier at a nominal 1024 Hz sampling rate in epilepsy patients. Data were stored as continuous float32 BrainVision files. Event labels were derived from the release's per-sample marker arrays, and electrode contact coordinates are given in native space.",
   "license": "No licence stated by the source: private copy, not for redistribution (OSF pex8r lists no licence)",
   "dataset_type": "raw",
   "authors": {
@@ -74,5 +74,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "10060b7a0e4ee5abab32dcd03133ad0ef4f6883e104aacfa4219ac6a42e2be31"
+  "source_hash": "0c36752ced502d6cafc7f83a4c3d003326cded2a3942b8030060cc39e46d1d03"
 }
