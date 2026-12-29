@@ -18,7 +18,7 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bv import wtsv, wjson, write_brainvision, signal_test, NumpyOnly, pickle_globals, ALLOWED_GLOBALS
 
-R = "<WORK>/ieeg-nemar-20261001"
+R = "<WORK>"
 MODE = sys.argv[1]
 CFG = {
     "speechtargets": dict(node="ak3dp", slug="herff-speechtargets", task="wordproduction",
@@ -28,7 +28,7 @@ CFG = {
     "insularerror": dict(node="wqsgr", slug="herff-insularerror", task="bciclosedloop",
                          keep=r"(ClosedLoop/CL_P\d\d_(rawEEG|labels|channels)\.npy|ErrorCorrection/CL_P\d\d_error_(rawEEG|labels|channels)\.npy|electrode_locations_P\d\d\.csv)$"),
 }[MODE]
-D = f"{R}/work/find9/lit/{CFG['slug']}"; F = f"{D}/files"; OUT = f"{D}/bids_draft"
+D = f"{R}<SCRATCH>/find9/lit/{CFG['slug']}"; F = f"{D}/files"; OUT = f"{D}/bids_draft"
 
 
 def get(u):

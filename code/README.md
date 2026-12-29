@@ -4,7 +4,7 @@
 
 Conversion scripts: `code/convert_herff.py`.
 
-Files added in this commit, copied byte-identically from the campaign harness (no code was edited; origin paths: `W` = `<WORK>/ieeg-nemar-20261005` on the cluster, `P` = `projects/ieeg-nemar-handoff` in the campaign workspace):
+Files added in this commit, copied byte-identically from the campaign harness (no code was edited; origin paths: `W` = `<WORK>` on the cluster, `P` = `projects/ieeg-nemar-handoff` in the campaign workspace):
 
 | file | origin | sha256 | why |
 |---|---|---|---|

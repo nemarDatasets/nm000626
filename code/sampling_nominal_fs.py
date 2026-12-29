@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""jfb1030 fix-all (Oct 2026), nm000626 (Julien Gadonneix report #2): SamplingFrequency = nominal 1024 Hz (Micromed amplifier,
+"""fixrun fix-all (Oct 2026), nm000626 (Julien Gadonneix report #2): SamplingFrequency = nominal 1024 Hz (Micromed amplifier,
 as stated in the paper) instead of the rate derived from the release's LSL timestamps (1023.998-1024.123 Hz).
 Evidence (fc_lsl626.py, cluster job ieeg-jfbc-lsl626-1030201355, lsl626.json): the released timestamps are NOT monotonic
 (90-3,964 backward steps per run, down to -36 ms; linear-fit residuals 2-46 ms), i.e. they are jittered receive times of the
@@ -10,7 +10,7 @@ Per run: .vhdr SamplingInterval = 976.5625 us (deposited header verified against
 _ieeg.json SamplingFrequency 1024, RecordingDuration = N/1024, the timestamp rate kept in SubjectArtefactDescription;
 channels.tsv sampling_frequency 1024; events.tsv onset = sample/1024 and duration = n_samples/1024 (n_samples = old duration x
 old rate, checked integral); participants.tsv duration_s = N/1024.
-Usage: jfb1030_626_nominal_fs.py <clone> <deposit tree> [--write]"""
+Usage: sampling_nominal_fs.py <clone> <deposit tree> [--write]"""
 import csv, glob, hashlib, json, os, re, sys
 C, T = sys.argv[1], sys.argv[2]
 WRITE = "--write" in sys.argv
@@ -95,5 +95,5 @@ for r in P:
     if r["participant_id"] in dur:
         r["duration_s"] = str(round(dur[r["participant_id"]], 2))
 wtsv(pp, P, list(P[0].keys()))
-json.dump(rep, open(f"{C}/code/jfb1030_626_nominal_fs_report.json" if WRITE else "/dev/null", "w"), indent=1)
+json.dump(rep, open(f"{C}/code/sampling_nominal_fs_report.json" if WRITE else "/dev/null", "w"), indent=1)
 print("NOMINAL_FS_DONE runs", len(rep), "write" if WRITE else "dry")

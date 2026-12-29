@@ -7,6 +7,7 @@ BrainVision); units are not stated in the release (written as uV). Sampling rate
 electrodes.tsv has one row per row of the release's `P##contact_coordinates_MNI_and_native_space.csv` (native-space
 x/y/z, mm), named by its `contact_name` column, so every channel in channels.tsv has a row (717 of 717; 109 listed
 contacts have no channel).
+Recorded channels per run: sub-P01 127, sub-P02 122, sub-P03 157, sub-P04 127, sub-P05 57, sub-P06 127.
 
 Participant codes (P##) are the release's; the same people may appear in other Maastricht releases (e.g. NEMAR nm000371,
 Verwoert 2022, and the Ottenhoff 2025 grasping release).
@@ -37,5 +38,5 @@ contiguous. Changed together: .vhdr SamplingInterval 976.5625 us (plain git file
 annex keys, with only this line changed), _ieeg.json SamplingFrequency and RecordingDuration (the timestamp rate is kept in
 SubjectArtefactDescription), channels.tsv sampling_frequency, events.tsv onset = sample / 1024 and duration (the `sample`
 column is unchanged; onsets move by at most 45 ms, at the end of sub-P01), participants.tsv duration_s. Data unchanged.
-Evidence: code/jfb1030_626_lsl_timestamps.json (fc_lsl626.py); script code/jfb1030_626_nominal_fs.py; per-run report
-code/jfb1030_626_nominal_fs_report.json.
+Evidence: code/sampling_lsl_timestamps.json (fc_lsl626.py); script code/sampling_nominal_fs.py; per-run report
+code/sampling_nominal_fs_report.json.
