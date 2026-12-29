@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset: Decoding brain-wide signatures of uninformed choices for BCI assisted decision-making",
-  "description": "Stereo-EEG recordings from six epilepsy patients at Maastricht UMC+ and Epilepsy Center Kempenhaeghe, collected to study brain-wide neural signatures of uninformed choices. The dataset supports research on brain-computer interface (BCI) assisted decision-making. It comprises continuous BrainVision recordings sampled at 1024 Hz, with events given as run-length encoded labels and electrode coordinates in native space.",
-  "methods_description": "Stereo-EEG was recorded with a Micromed amplifier at a nominal 1024 Hz sampling rate, stored as float32 BrainVision files. Six participants each contributed one continuous run (about 0.6 h in total). Per-sample label and marker arrays were run-length encoded into events, and electrode contact coordinates are given in native space.",
+  "description": "Stereo-EEG recordings from six participants at Maastricht UMC+ and Epilepsy Center Kempenhaeghe, collected to study brain-wide neural signatures of uninformed choices for brain-computer interface (BCI) assisted decision-making. The release contains six continuous runs (about 0.6 hours in total) in BIDS format with per-sample event labels and electrode coordinates in native space.",
+  "methods_description": "Stereotactic EEG was recorded continuously with Micromed SD LTM amplifiers (nominal 1024 Hz sampling rate) in participants with implanted electrodes. Event markers are run-length encoded from per-sample label arrays, and electrode positions are given in native-space coordinates.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,24 +19,18 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "intracranial EEG"
-    },
-    {
       "term": "brain-computer interface"
     },
     {
-      "term": "Clinical Decision-Making",
+      "term": "Decision Making",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000066491"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
     },
     {
-      "term": "uninformed choices"
+      "term": "intracranial EEG"
     },
     {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+      "term": "uninformed choice"
     }
   ],
   "related_identifiers": [
@@ -79,5 +73,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "ef91bfab18f725edd1e98b14b54a8c27b550f69035c7a2800be0832263596c2a"
+  "source_hash": "ad3e69bd01fc43e3fc4616d38958c99b6eb18358ec899206ce868e11bf0ebd55"
 }
