@@ -2,14 +2,14 @@
   "species": {
     "Description": "species"
   },
-  "source_id": {
-    "Description": "participant code of the release (P##)"
-  },
   "n_channels": {
     "Description": "channels"
   },
   "duration_s": {
     "Description": "recording length",
     "Units": "s"
+  },
+  "participant_id": {
+    "Description": "Unique participant label"
   }
 }

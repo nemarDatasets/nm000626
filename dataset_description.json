@@ -1,21 +1,23 @@
 {
-  "Name": "Uninformed choices for BCI-assisted decision-making: brain-wide sEEG (Gimple et al. 2025, OSF pex8r)",
+  "Name": "Dataset: Decoding brain-wide signatures of uninformed choices for BCI assisted decision-making",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.1",
-  "License": "No licence stated by the source: private copy, not for redistribution (OSF pex8r lists no licence)",
+  "Version": "1.0.2",
+  "License": "CC-BY-4.0",
   "Authors": [
     "Sophia Gimple",
     "Christian Herff"
   ],
   "HowToAcknowledge": "Cite the paper and the OSF project listed in ReferencesAndLinks.",
   "ReferencesAndLinks": [
-    "https://osf.io/pex8r/",
+    "https://osf.io/pex8r",
     "https://doi.org/10.1101/2025.11.12.688013"
   ],
   "SourceDatasets": [
     {
-      "URL": "https://osf.io/pex8r/"
+      "URL": "https://osf.io/pex8r",
+      "DOI": "10.17605/OSF.IO/PEX8R",
+      "Version": "2026-12-28"
     }
   ],
   "GeneratedBy": [
@@ -25,10 +27,10 @@
     },
     {
       "Name": "dep1027lit_stage.py",
-      "Description": "Packaging of the find9 literature-lane BIDS conversion as a private NEMAR copy (README/licence text only; data files unchanged)."
+      "Description": "Packaging of the BIDS conversion (README and licence text only; data files unchanged)."
     }
   ],
-  "Acknowledgements": "Private NEMAR copy of OSF project pex8r (https://osf.io/pex8r/), data of Gimple et al. (2025) 'Uninformed choices for BCI-assisted decision-making', bioRxiv doi:10.1101/2025.11.12.688013 (Maastricht UMC+ / Kempenhaeghe, Herff lab). Not to be published.",
+  "Acknowledgements": "Data of Gimple et al. (2025) 'Uninformed choices for BCI-assisted decision-making', bioRxiv doi:10.1101/2025.11.12.688013 (Maastricht UMC+ / Kempenhaeghe, Herff lab), shared on OSF (https://osf.io/pex8r).",
   "EthicsApprovals": [
     "Participants volunteered to participate in the research and signed an informed consent form. The study was approved by the review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 20180451)."
   ]

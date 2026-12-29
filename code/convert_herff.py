@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""find9 lit lane: Maastricht/Kempenhaeghe sEEG releases of the Herff lab (neuralinterfacinglab) -> private BIDS-iEEG drafts.
-Run INSIDE a Voyager Job (downloads first, anonymous OSF). NO upload.
+"""find9 lit lane: Maastricht/Kempenhaeghe sEEG releases of the Herff lab (neuralinterfacinglab) -> BIDS-iEEG drafts.
+Run INSIDE a cluster job (downloads first, anonymous OSF). NO upload.
 usage: convert_herff.py speechtargets|uninformed|insularerror
 
 speechtargets  OSF ak3dp, Verwoert et al. 2025 Cell Reports 44(9) (bioRxiv 10.1101/2024.11.29.626019), CC-BY 4.0:
@@ -18,7 +18,7 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bv import wtsv, wjson, write_brainvision, signal_test, NumpyOnly, pickle_globals, ALLOWED_GLOBALS
 
-R = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261001"
+R = "<WORK>/ieeg-nemar-20261001"
 MODE = sys.argv[1]
 CFG = {
     "speechtargets": dict(node="ak3dp", slug="herff-speechtargets", task="wordproduction",

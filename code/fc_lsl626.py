@@ -4,7 +4,7 @@ and the time they add, the rate of a linear fit of timestamp vs sample index, th
 peak position (whole-run spectrum, nominal 1024 Hz vs timestamp rate). Output JSON lines."""
 import json, os, re, sys
 import numpy as np
-F = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005/work/find9/lit/herff-uninformedchoice/files"
+F = "<WORK>/ieeg-nemar-20261005/work/find9/lit/herff-uninformedchoice/files"
 out = []
 for P in sorted(d for d in os.listdir(F) if re.fullmatch(r"P\d\d", d)):
     ts = np.load(f"{F}/{P}/sEEG_timestamps_{P}.npy").ravel().astype(np.float64)
@@ -37,5 +37,5 @@ for P in sorted(d for d in os.listdir(F) if re.fullmatch(r"P\d\d", d)):
              mains_peak_hz_at_1024=pkn, mains_peak_hz_at_ts_rate=(pkn * ((n - 1) / span) / 1024 if pkn else None), n_ch_with_peak=len(pk),
              expected_duration_at_1024_s=float(n / 1024))
     print(json.dumps(r), flush=True); out.append(r)
-json.dump(out, open("/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005/work/jfb1030/fixall-C/lsl626.json", "w"), indent=1)
+json.dump(out, open("<WORK>/ieeg-nemar-20261005/work/jfb1030/fixall-C/lsl626.json", "w"), indent=1)
 print("LSL626_DONE")

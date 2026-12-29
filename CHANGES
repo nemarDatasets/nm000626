@@ -1,3 +1,9 @@
+1.0.2	2026-12-29
+  - License CC-BY-4.0, as now stated on the OSF project pex8r; LICENSE file added.
+  - Name and README title set to the OSF title; Source, License and Ethics sections in README; SourceDatasets completed.
+  - participants.tsv: removed the redundant upstream participant-code column; participant_id described in participants.json.
+  - ieeg.json: Manufacturer added. Local computing paths in code/ replaced by placeholders.
+
 1.0.1 2026-12-06
   - events.json: column descriptions added (enrich_events).
 

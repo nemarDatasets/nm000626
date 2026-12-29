@@ -1,10 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Uninformed choices for BCI-assisted decision-making: brain-wide sEEG (Gimple et al. 2025, OSF pex8r)",
+  "title": "Dataset: Decoding brain-wide signatures of uninformed choices for BCI assisted decision-making",
   "description": "Stereo-EEG recordings from 6 participants undergoing clinical monitoring at Kempenhaeghe, collected at Maastricht UMC+ (Herff lab) to study brain-wide neural signatures of uninformed choices for brain-computer interface (BCI) assisted decision-making. The dataset comprises 6 continuous runs (about 0.6 h in total) sampled at a nominal 1024 Hz, with per-sample event markers run-length encoded into events, and electrode coordinates in native space.",
   "methods_description": "Stereo-EEG was recorded with a Micromed amplifier at a nominal 1024 Hz sampling rate in epilepsy patients. Data were stored as continuous float32 BrainVision files. Event labels were derived from the release's per-sample marker arrays, and electrode contact coordinates are given in native space.",
-  "license": "No licence stated by the source: private copy, not for redistribution (OSF pex8r lists no licence)",
+  "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
     "Sophia Gimple": {

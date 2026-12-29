@@ -56,4 +56,4 @@ Source CSV sha256:
 **Coverage**: 6 of 6 subjects, 826 of 826 electrodes.tsv rows, 717 of 717 channels.
 
 Reproduce: `python code/receipts/2026-10-29_electrode-names.py <nm000626 root> <nm000626 git clone> <OSF pex8r dir>`
-(Slurm job 14027392, Python 3.12.15, numpy 2.5.4).
+(Python 3.12.15, numpy 2.5.4).
