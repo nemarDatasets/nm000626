@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Dataset: Decoding brain-wide signatures of uninformed choices for BCI assisted decision-making",
-  "description": "Stereo-EEG recordings from six participants at Maastricht UMC+ and Epilepsy Center Kempenhaeghe, collected to study brain-wide neural signatures of uninformed choices for brain-computer interface (BCI) assisted decision-making. The release contains six continuous runs (about 0.6 hours in total) in BIDS format with per-sample event labels and electrode coordinates in native space.",
-  "methods_description": "Stereotactic EEG was recorded continuously with Micromed SD LTM amplifiers (nominal 1024 Hz sampling rate) in participants with implanted electrodes. Event markers are run-length encoded from per-sample label arrays, and electrode positions are given in native-space coordinates.",
+  "description": "Stereo-EEG recordings from six epilepsy patients at Maastricht UMC+ and Kempenhaeghe, collected during a decision-making task to study brain-wide signatures of uninformed choices. The dataset supports decoding of choice-related neural activity for brain-computer-interface (BCI) assisted decision-making. It includes continuous recordings, per-sample event labels, and electrode coordinates in native space.",
+  "methods_description": "Stereotactic EEG was recorded with Micromed SD LTM amplifiers from implanted depth electrodes in six participants (6 continuous runs, about 0.6 h in total). Data are stored as float32 BrainVision files at 1024 Hz. Events are run-length encoded from the release's per-sample label arrays.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,18 +19,19 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "brain-computer interface"
+      "term": "decision-making"
     },
     {
-      "term": "Decision Making",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
+      "term": "brain-computer interface"
     },
     {
       "term": "intracranial EEG"
     },
     {
-      "term": "uninformed choice"
+      "term": "epilepsy"
+    },
+    {
+      "term": "neural decoding"
     }
   ],
   "related_identifiers": [
@@ -53,6 +54,11 @@
       "identifier": "10.17605/OSF.IO/PEX8R",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.isci.2026.118544",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -73,5 +79,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "ad3e69bd01fc43e3fc4616d38958c99b6eb18358ec899206ce868e11bf0ebd55"
+  "source_hash": "22dac3b7dae78d5445e13e31679b87b6008425926fa5bc40f1cf2c817fd3c7fc"
 }
