@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Dataset: Decoding brain-wide signatures of uninformed choices for BCI assisted decision-making",
-  "description": "Stereo-EEG recordings from six epilepsy patients at Maastricht UMC+ and Kempenhaeghe, collected during a decision-making task to study brain-wide signatures of uninformed choices. The dataset supports decoding of choice-related neural activity for brain-computer-interface (BCI) assisted decision-making. It includes continuous recordings, per-sample event labels, and electrode coordinates in native space.",
-  "methods_description": "Stereotactic EEG was recorded with Micromed SD LTM amplifiers from implanted depth electrodes in six participants (6 continuous runs, about 0.6 h in total). Data are stored as float32 BrainVision files at 1024 Hz. Events are run-length encoded from the release's per-sample label arrays.",
+  "description": "Stereo-EEG recordings from six participants at Maastricht UMC+ / Kempenhaeghe collected during a decision-making task, used to decode brain-wide signatures of uninformed choices for brain-computer interface (BCI) assisted decision-making. The release includes continuous BrainVision recordings (about 0.6 h in total), run-length encoded event markers, and electrode contact coordinates in native space. It accompanies the published iScience paper (Gimple et al., 'Decoding brain-wide signatures of information coding during decision-making', iScience 30(1), 118544) and the bioRxiv preprint (2025).",
+  "methods_description": "Stereo-EEG was recorded with Micromed SD LTM amplifiers in six participants. Recordings are continuous and stored as float32 BrainVision files. The sampling rate of 1024 Hz is nominal: it is the value set in the authors' analysis code (eeg_sr=1024), and neither the paper nor the preprint states a rate. Events come from per-sample label and marker arrays, run-length encoded into onset, duration and label. Electrode contact coordinates are given in native space.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,16 +19,22 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "decision-making"
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Clinical Decision-Making",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000066491"
     },
     {
       "term": "brain-computer interface"
     },
     {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "epilepsy"
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
       "term": "neural decoding"
@@ -38,7 +44,7 @@
     {
       "identifier": "10.1101/2025.11.12.688013",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000626",
@@ -79,5 +85,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "22dac3b7dae78d5445e13e31679b87b6008425926fa5bc40f1cf2c817fd3c7fc"
+  "source_hash": "91a54c582b9e2471d689d9e5fcabedb6e49f734d32c7caf26cd92ae0c530324f"
 }
