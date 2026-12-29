@@ -1,3 +1,5 @@
+1.0.3	2026-12-29
+  - README and ieeg.json: the nominal 1024 Hz rate is no longer attributed to the paper (the paper names the Micromed amplifiers but states no sampling rate).
 1.0.2	2026-12-29
   - License CC-BY-4.0, as now stated on the OSF project pex8r; LICENSE file added.
   - Name and README title set to the OSF title; Source, License and Ethics sections in README; SourceDatasets completed.

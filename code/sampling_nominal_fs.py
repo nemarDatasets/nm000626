@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """fixrun fix-all (Oct 2026), nm000626 (Julien Gadonneix report #2): SamplingFrequency = nominal 1024 Hz (Micromed amplifier,
-as stated in the paper) instead of the rate derived from the release's LSL timestamps (1023.998-1024.123 Hz).
+nominal Micromed rate, not stated in the paper) instead of the rate derived from the release's LSL timestamps (1023.998-1024.123 Hz).
 Evidence (fc_lsl626.py, cluster job ieeg-jfbc-lsl626-1030201355, lsl626.json): the released timestamps are NOT monotonic
 (90-3,964 backward steps per run, down to -36 ms; linear-fit residuals 2-46 ms), i.e. they are jittered receive times of the
 recording computer, and the rates derived from them scatter around 1024 Hz (4 of 6 runs within 7 ppm, at most +120 ppm) without
@@ -78,7 +78,7 @@ for js in sorted(glob.glob(f"{C}/sub-*/ieeg/*_ieeg.json")):
     sc["SamplingFrequency"] = FS; sc["RecordingDuration"] = N / FS
     sad = sc.get("SubjectArtefactDescription", "")
     add = (f" Rate derived from the release's LSL timestamps: {fs0} Hz (computer receive times, jittered); SamplingFrequency is the "
-           f"nominal amplifier rate 1024 Hz (Micromed, as in the paper), Oct 2026.")
+           f"nominal 1024 Hz Micromed rate used by this release (not stated in the paper), Oct 2026.")
     if "nominal amplifier rate 1024 Hz" not in sad:
         sc["SubjectArtefactDescription"] = (sad + add).strip()
     dur[sub] = N / FS
