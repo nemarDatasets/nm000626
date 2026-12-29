@@ -13,11 +13,11 @@
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
   "TriggerChannelCount": 0,
-  "iEEGReference": "as released (see paper)",
+  "iEEGReference": "One contact located in white matter that was previously determined to not show any epileptic activity (paper, Methods); contact name not given",
   "iEEGGround": "n/a",
   "ElectricalStimulation": false,
   "TaskDescription": "Choices between options without informative cues, for BCI-assisted decision-making (Gimple et al. 2025); events = per-sample marker strings of the release, run-length encoded.",
   "Instructions": "n/a",
-  "SubjectArtefactDescription": "80 timestamp gaps > 1.5 samples in the release (samples written contiguously). Rate derived from the release's LSL timestamps: 1024.123 Hz (computer receive times, jittered); SamplingFrequency is the nominal 1024 Hz Micromed rate used by this release (not stated in the paper), Oct 2026.",
+  "SubjectArtefactDescription": "80 timestamp gaps > 1.5 samples in the release (samples written contiguously). Rate derived from the release's LSL timestamps: 1024.123 Hz (computer receive times, jittered); SamplingFrequency is 1024 Hz, as set in the authors' analysis code (eeg_sr=1024); the paper does not state a rate.",
   "Manufacturer": "Micromed"
 }

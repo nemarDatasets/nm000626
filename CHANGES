@@ -1,3 +1,9 @@
+1.0.4	2026-12-29
+  - README, ieeg.json: the 1024 Hz sampling rate is attributed to the authors' analysis code (eeg_sr=1024), which the OSF wiki links; the paper and preprint state no rate.
+  - README, dataset_description.json: published paper (iScience, doi:10.1016/j.isci.2026.118544) and analysis code cited; paper titles corrected.
+  - ieeg.json: iEEGReference describes the white-matter reference contact given in the paper.
+  - code/: README.md and PATHS.md state that paths in the scripts were replaced by placeholders; the review receipt no longer says the paper gives 1024 Hz.
+
 1.0.3	2026-12-29
   - README and ieeg.json: the nominal 1024 Hz rate is no longer attributed to the paper (the paper names the Micromed amplifiers but states no sampling rate).
 1.0.2	2026-12-29
@@ -6,9 +12,9 @@
   - participants.tsv: removed the redundant upstream participant-code column; participant_id described in participants.json.
   - ieeg.json: Manufacturer added. Local computing paths in code/ replaced by placeholders.
 
-1.0.1 2026-12-06
+1.0.1	2026-12-06
   - events.json: column descriptions added (enrich_events).
 
-1.0.0 2026-10-29
+1.0.0	2026-10-29
   - SamplingFrequency = nominal 1024 Hz (was the LSL-timestamp rate 1023.998-1024.123 Hz) in .vhdr (plain git), ieeg.json, channels.tsv; events.tsv onsets/durations from the unchanged sample column; participants.tsv duration_s; README 'Sampling rate'.
   - electrodes.tsv (6 files, 826 rows): `name` is the release CSV's `contact_name` instead of its row index, so all 717 channels match a row; coordinates unchanged. README note; code/convert_herff.py reads `contact_name`.

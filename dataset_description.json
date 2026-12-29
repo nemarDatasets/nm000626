@@ -2,16 +2,18 @@
   "Name": "Dataset: Decoding brain-wide signatures of uninformed choices for BCI assisted decision-making",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "License": "CC-BY-4.0",
   "Authors": [
     "Sophia Gimple",
     "Christian Herff"
   ],
-  "HowToAcknowledge": "Cite the paper and the OSF project listed in ReferencesAndLinks.",
+  "HowToAcknowledge": "Cite the paper (https://doi.org/10.1016/j.isci.2026.118544) and the OSF project (https://osf.io/pex8r).",
   "ReferencesAndLinks": [
     "https://osf.io/pex8r",
-    "https://doi.org/10.1101/2025.11.12.688013"
+    "https://doi.org/10.1016/j.isci.2026.118544",
+    "https://doi.org/10.1101/2025.11.12.688013",
+    "https://github.com/GimpleSophia/Decoding-brain-wide-signatures-of-uninformed-choices-for-BCI-assisted-decision-making"
   ],
   "SourceDatasets": [
     {
@@ -30,7 +32,7 @@
       "Description": "Packaging of the BIDS conversion (README and licence text only; data files unchanged)."
     }
   ],
-  "Acknowledgements": "Data of Gimple et al. (2025) 'Uninformed choices for BCI-assisted decision-making', bioRxiv doi:10.1101/2025.11.12.688013 (Maastricht UMC+ / Kempenhaeghe, Herff lab), shared on OSF (https://osf.io/pex8r).",
+  "Acknowledgements": "Data of Gimple et al., 'Decoding brain-wide signatures of information coding during decision-making', iScience 30(1), 118544, doi:10.1016/j.isci.2026.118544 (preprint: 'Decoding brain-wide signatures of uninformed choices for BCI assisted decision-making', bioRxiv doi:10.1101/2025.11.12.688013), Maastricht UMC+ / Kempenhaeghe, Herff lab, shared on OSF (https://osf.io/pex8r).",
   "EthicsApprovals": [
     "Participants volunteered to participate in the research and signed an informed consent form. The study was approved by the review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 20180451)."
   ]

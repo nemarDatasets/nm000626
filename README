@@ -1,8 +1,8 @@
 # Dataset: Decoding brain-wide signatures of uninformed choices for BCI assisted decision-making
 
-Source: https://osf.io/pex8r ; paper: https://doi.org/10.1101/2025.11.12.688013. Maastricht UMC+ / Kempenhaeghe stereo-EEG (Herff lab).
+Source: https://osf.io/pex8r ; paper: https://doi.org/10.1016/j.isci.2026.118544 (iScience; preprint https://doi.org/10.1101/2025.11.12.688013). Maastricht UMC+ / Kempenhaeghe stereo-EEG (Herff lab).
 6 participants, 6 continuous runs, total 0.597 h. Arrays were written unchanged (float32
-BrainVision); units are not stated in the release (written as uV). Sampling rate 1024 Hz (nominal Micromed rate, not stated in the paper; see
+BrainVision); units are not stated in the release (written as uV). Sampling rate 1024 Hz (the value set in the authors' analysis code; see
 "Sampling rate" below). Events are the release's per-sample label/marker arrays, run-length encoded (onset, duration, label).
 electrodes.tsv has one row per row of the release's `P##contact_coordinates_MNI_and_native_space.csv` (native-space
 x/y/z, mm), named by its `contact_name` column, so every channel in channels.tsv has a row (717 of 717; 109 listed
@@ -17,8 +17,11 @@ Channel-name comparison: P02 matches nm000371 sub-10. Other participants may als
 check before pooling subject counts.
 
 ## Source
-OSF project "Dataset: Decoding brain-wide signatures of uninformed choices for BCI assisted decision-making": https://osf.io/pex8r (doi:10.17605/OSF.IO/PEX8R). Data of Gimple et al. (2025) 'Uninformed choices for
-BCI-assisted decision-making', bioRxiv doi:10.1101/2025.11.12.688013.
+OSF project "Dataset: Decoding brain-wide signatures of uninformed choices for BCI assisted decision-making": https://osf.io/pex8r (doi:10.17605/OSF.IO/PEX8R). Data of:
+- Gimple et al., "Decoding brain-wide signatures of information coding during decision-making", iScience 30(1), 118544, https://doi.org/10.1016/j.isci.2026.118544 (published version).
+- Gimple et al. (2025), "Decoding brain-wide signatures of uninformed choices for BCI assisted decision-making", bioRxiv, https://doi.org/10.1101/2025.11.12.688013 (preprint).
+
+Authors' analysis code, linked from the OSF wiki: https://github.com/GimpleSophia/Decoding-brain-wide-signatures-of-uninformed-choices-for-BCI-assisted-decision-making
 
 ## License
 CC BY 4.0, as stated on the OSF project (see LICENSE). Credit the authors and cite the paper and the OSF project.
@@ -29,7 +32,9 @@ review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC 201
 
 ## Sampling rate (Oct 2026)
 
-The paper (preprint v1 full text) names the Micromed SD LTM amplifiers but does not state a sampling rate. SamplingFrequency is the nominal 1024 Hz Micromed rate used by this release (a curator value, not a figure from the paper). Up to Oct 2026 this copy gave a
+SamplingFrequency is 1024 Hz, the value the authors set in their analysis code for these data (`eeg_sr=1024`, commented
+"sampling rate of the eeg data", in `Load_data_Extract_features.py`: https://github.com/GimpleSophia/Decoding-brain-wide-signatures-of-uninformed-choices-for-BCI-assisted-decision-making).
+The published paper and the preprint name the Micromed SD LTM amplifiers but do not state a sampling rate. Up to Oct 2026 this copy gave a
 rate derived from the release's LSL timestamps (1023.998-1024.123 Hz; external review by J. Gadonneix, issue 2). Those
 timestamps are receive times of the recording computer: they are not monotonic (90-3,964 backward steps per run, down to
 -36 ms; 2-46 ms from a straight line), and the rates derived from them scatter around 1024 Hz (4 of 6 runs within 7 ppm, at
