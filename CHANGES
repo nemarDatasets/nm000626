@@ -1,3 +1,6 @@
+1.0.5	2026-12-29
+  - README: overlap of participants with nm000628, nm000516 and nm000371 stated for all four people, inferred from the contact names.
+
 1.0.4	2026-12-29
   - README, ieeg.json: the 1024 Hz sampling rate is attributed to the authors' analysis code (eeg_sr=1024), which the OSF wiki links; the paper and preprint state no rate.
   - README, dataset_description.json: published paper (iScience, doi:10.1016/j.isci.2026.118544) and analysis code cited; paper titles corrected.

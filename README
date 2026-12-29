@@ -9,12 +9,21 @@ x/y/z, mm), named by its `contact_name` column, so every channel in channels.tsv
 contacts have no channel).
 Recorded channels per run: sub-P01 127, sub-P02 122, sub-P03 157, sub-P04 127, sub-P05 57, sub-P06 127.
 
-Participant codes (P##) are the release's; the same people may appear in other Maastricht releases (e.g. NEMAR nm000371,
-Verwoert 2022, and the Ottenhoff 2025 grasping release).
+Participant codes (P##) are the release's. Four of the six people also appear in other NEMAR datasets, see the next section.
 
 ## Person overlap with other releases
-Channel-name comparison: P02 matches nm000371 sub-10. Other participants may also appear in other Maastricht releases;
-check before pooling subject counts.
+Four of the six participants very probably took part in other studies of the same group as well:
+
+| Here | nm000628 | nm000516 | nm000371 |
+|---|---|---|---|
+| sub-P02 | sub-P10 | sub-prep04 | sub-10 |
+| sub-P04 | sub-P11 | sub-prep05 | |
+| sub-P05 | sub-P12 | | |
+| sub-P06 | sub-P14 | | |
+
+This was inferred from the contact names, not stated by the authors: the sets of names are identical in these pairs, while no other
+pair shares more than about two thirds of the names. For sub-P01 and sub-P03 no match was found in these three datasets. The tasks and
+recordings differ. Do not count these people twice when pooling datasets.
 
 ## Source
 OSF project "Dataset: Decoding brain-wide signatures of uninformed choices for BCI assisted decision-making": https://osf.io/pex8r (doi:10.17605/OSF.IO/PEX8R). Data of:
